@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Tamanna!
 
-<!--
-**tamu996/tamu996** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ICT Undergraduate Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm currently exploring the world of programming, problem-solving, and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- Currently pursuing my undergraduate degree in Information and Communication Technology.
+- Learning C programming and Data Structures.
+- Exploring Object-Oriented Programming and database management.
+- Interested in problem-solving and continuous learning.
+
+### Currently Learning
+- C Programming
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- MySQL
+
+### Goals
+- Strengthen my programming fundamentals.
+- Build meaningful projects.
+- Improve my problem-solving skills.
+- Explore new technologies and contribute to open-source projects.
+
+---
+
+*Learning, building, and growing one step at a time.*
